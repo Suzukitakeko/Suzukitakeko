@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 447" width="1200" height="447" role="img" aria-label="Figure 2. Where 496 starred repositories go, by topic: video &amp; multimodal LLMs 23%, KV cache &amp; fast inference 15%, token pruning &amp; compression 12%, research craft 10%, agents &amp; harnesses 10%, quantization &amp; low-bit 4%, VLA &amp; world models 3%, diffusion language models 2%, everything else 22%.">
-<title>Figure 2. Where 496 starred repositories go, by topic: video &amp; multimodal LLMs 23%, KV cache &amp; fast inference 15%, token pruning &amp; compression 12%, research craft 10%, agents &amp; harnesses 10%, quantization &amp; low-bit 4%, VLA &amp; world models 3%, diffusion language models 2%, everything else 22%.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 447" width="1200" height="447" role="img" aria-label="Figure 2. Where 497 starred repositories go, by topic: video &amp; multimodal LLMs 23%, KV cache &amp; fast inference 15%, token pruning &amp; compression 12%, research craft 10%, agents &amp; harnesses 10%, quantization &amp; low-bit 4%, VLA &amp; world models 3%, diffusion language models 2%, everything else 22%.">
+<title>Figure 2. Where 497 starred repositories go, by topic: video &amp; multimodal LLMs 23%, KV cache &amp; fast inference 15%, token pruning &amp; compression 12%, research craft 10%, agents &amp; harnesses 10%, quantization &amp; low-bit 4%, VLA &amp; world models 3%, diffusion language models 2%, everything else 22%.</title>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1416"/><stop offset="1" stop-color="#12211F"/></linearGradient>
 
@@ -18,8 +18,8 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <path fill="#E5565F" opacity="1" d="M338 95h10v10h-10zM351 95h10v10h-10zM364 95h10v10h-10zM377 95h10v10h-10zM390 95h10v10h-10zM403 95h10v10h-10zM416 95h10v10h-10zM429 95h10v10h-10zM442 95h10v10h-10zM455 95h10v10h-10zM468 95h10v10h-10zM481 95h10v10h-10zM494 95h10v10h-10zM507 95h10v10h-10zM520 95h10v10h-10zM533 95h10v10h-10zM546 95h10v10h-10zM559 95h10v10h-10zM572 95h10v10h-10zM585 95h10v10h-10zM598 95h10v10h-10zM611 95h10v10h-10zM624 95h10v10h-10zM637 95h10v10h-10zM650 95h10v10h-10zM663 95h10v10h-10zM676 95h10v10h-10zM689 95h10v10h-10zM702 95h10v10h-10zM715 95h10v10h-10z"/>
 <text x="736" y="104" class="r">.23<tspan class="d"> · 115</tspan></text>
 <text x="318" y="135" text-anchor="end" class="i" style="letter-spacing:.02em">KV cache &amp; fast inference</text>
-<path fill="#5DB5A6" opacity="1" d="M338 126h10v10h-10zM351 126h10v10h-10zM364 126h10v10h-10zM377 126h10v10h-10zM390 126h10v10h-10zM403 126h10v10h-10zM416 126h10v10h-10zM429 126h10v10h-10zM442 126h10v10h-10zM455 126h10v10h-10zM468 126h10v10h-10zM481 126h10v10h-10zM494 126h10v10h-10zM507 126h10v10h-10zM520 126h10v10h-10zM533 126h10v10h-10zM546 126h10v10h-10zM559 126h10v10h-10zM572 126h10v10h-10z"/><path fill="#5DB5A6" opacity="0.62" d="M585 126h10v10h-10z"/>
-<text x="606" y="135" class="">.15<tspan class="d"> · 76</tspan></text>
+<path fill="#5DB5A6" opacity="1" d="M338 126h10v10h-10zM351 126h10v10h-10zM364 126h10v10h-10zM377 126h10v10h-10zM390 126h10v10h-10zM403 126h10v10h-10zM416 126h10v10h-10zM429 126h10v10h-10zM442 126h10v10h-10zM455 126h10v10h-10zM468 126h10v10h-10zM481 126h10v10h-10zM494 126h10v10h-10zM507 126h10v10h-10zM520 126h10v10h-10zM533 126h10v10h-10zM546 126h10v10h-10zM559 126h10v10h-10zM572 126h10v10h-10zM585 126h10v10h-10z"/>
+<text x="606" y="135" class="">.15<tspan class="d"> · 77</tspan></text>
 <text x="318" y="166" text-anchor="end" class="i" style="letter-spacing:.02em">token pruning &amp; compression</text>
 <path fill="#5DB5A6" opacity="1" d="M338 157h10v10h-10zM351 157h10v10h-10zM364 157h10v10h-10zM377 157h10v10h-10zM390 157h10v10h-10zM403 157h10v10h-10zM416 157h10v10h-10zM429 157h10v10h-10zM442 157h10v10h-10zM455 157h10v10h-10zM468 157h10v10h-10zM481 157h10v10h-10zM494 157h10v10h-10zM507 157h10v10h-10zM520 157h10v10h-10z"/>
 <text x="541" y="166" class="">.12<tspan class="d"> · 58</tspan></text>
@@ -46,9 +46,9 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <text x="1150.1" y="100" text-anchor="end">PEAK <tspan class="r">62</tspan></text>
 <path d="M896 360.5h254.1" stroke="#F2E9D8" stroke-opacity="0.192"/>
 <text x="896" y="379" class="d" style="font-size:13px">2025-01</text>
-<text x="1150.1" y="379" text-anchor="end" class="d" style="font-size:13px">2026-12</text><text x="48" y="58"><tspan class="i">FIG. 2</tspan> <tspan class="d">·</tspan> <tspan class="i">ATTENTION, AVERAGED OVER</tspan> <tspan class="r">496</tspan> <tspan class="i">STARS</tspan></text>
+<text x="1150.1" y="379" text-anchor="end" class="d" style="font-size:13px">2026-12</text><text x="48" y="58"><tspan class="i">FIG. 2</tspan> <tspan class="d">·</tspan> <tspan class="i">ATTENTION, AVERAGED OVER</tspan> <tspan class="r">497</tspan> <tspan class="i">STARS</tspan></text>
 <text x="1152" y="58" text-anchor="end" class="d">softmax not included</text>
 <path d="M48 76H1152" stroke="#F2E9D8" stroke-opacity="0.12"/>
 <text x="48" y="417" class="d">computed from public stars</text>
-<text x="1152" y="417" text-anchor="end" class="d">updated 2026-12-01</text>
+<text x="1152" y="417" text-anchor="end" class="d">updated 2026-12-03</text>
 </svg>
