@@ -41,7 +41,6 @@
 #### Patches upstream
 
 <!-- patches:start -->
-- `open` [elviscjn-cjn/antigravity-context-viewer#133](https://github.com/elviscjn-cjn/antigravity-context-viewer/pull/133) — test: fix cross-platform fixtures and isolate update tests
 - `merged` [Lliar-liar/Daily-Omni#3](https://github.com/Lliar-liar/Daily-Omni/pull/3) — Fix Qwen2.5-Omni implementation bugs and optimize input order for &gt;10% performance boost
 <!-- patches:end -->
 
